@@ -1,0 +1,393 @@
+
+/* BTS WORLD - CSS sencillo para estudiantes */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(248, 245, 252);
+    color: rgb(41, 32, 51);
+    line-height: 1.6;
+}
+
+header {
+    background-color: rgb(36, 21, 56);
+    color: white;
+    padding: 18px 5%;
+}
+
+.logo {
+    color: rgb(215, 186, 255);
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav {
+    margin-top: 12px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 7px 10px;
+    margin: 3px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    background-color: rgb(121, 86, 168);
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.hero {
+    background-image: linear-gradient(rgba(30, 15, 48, 0.78), rgba(30, 15, 48, 0.78)),
+    url("portada_bts.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 85px 5%;
+    text-align: left;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 10px 0;
+}
+
+.hero p {
+    max-width: 650px;
+}
+
+.boton {
+    display: inline-block;
+    background-color: rgb(199, 167, 237);
+    color: rgb(36, 21, 56);
+    padding: 10px 18px;
+    margin: 10px 8px 0 0;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background-color: rgb(225, 208, 245);
+}
+
+section {
+    padding: 45px 0;
+}
+
+h2 {
+    color: rgb(84, 52, 119);
+    font-size: 30px;
+}
+
+h3 {
+    color: rgb(84, 52, 119);
+}
+
+p {
+    text-align: justify;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.feature-img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid rgb(227, 217, 238);
+    padding: 18px;
+    flex: 1 1 250px;
+    border-radius: 6px;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.member-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.member {
+    background-color: white;
+    border: 1px solid rgb(227, 217, 238);
+    width: calc(25% - 14px);
+    min-width: 210px;
+    padding-bottom: 15px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.member img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.member-info {
+    padding: 12px;
+}
+
+.member-info h3 {
+    margin: 5px 0;
+}
+
+.member-info p {
+    font-size: 14px;
+}
+
+.member-info small {
+    background-color: rgb(238, 229, 248);
+    color: rgb(84, 52, 119);
+    padding: 4px 7px;
+}
+
+.page-banner {
+    background-color: rgb(76, 50, 109);
+    color: white;
+    padding: 45px 5%;
+}
+
+.page-banner h1 {
+    font-size: 38px;
+    margin: 5px 0;
+}
+
+.page-banner p {
+    color: rgb(240, 232, 248);
+}
+
+.breadcrumb {
+    padding: 15px 5%;
+    color: rgb(117, 103, 129);
+    font-size: 14px;
+}
+
+.breadcrumb a {
+    color: rgb(101, 67, 141);
+}
+
+.article {
+    max-width: 900px;
+    margin: auto;
+}
+
+.article h2 {
+    margin-top: 35px;
+}
+
+.article figure {
+    margin: 25px 0;
+}
+
+.article figcaption {
+    font-size: 13px;
+    color: rgb(117, 103, 129);
+}
+
+.quote {
+    background-color: rgb(238, 231, 246);
+    border-left: 5px solid rgb(141, 104, 183);
+    padding: 15px;
+    margin: 25px 0;
+}
+
+.index-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.index-link {
+    background-color: white;
+    border: 1px solid rgb(227, 217, 238);
+    padding: 16px;
+    flex: 1 1 300px;
+    text-decoration: none;
+    color: rgb(41, 32, 51);
+}
+
+.index-link strong {
+    display: block;
+    color: rgb(84, 52, 119);
+}
+
+.index-link span {
+    font-size: 14px;
+    color: rgb(117, 103, 129);
+}
+
+.data-box {
+    background-color: white;
+    border: 1px solid rgb(227, 217, 238);
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.media {
+    background-color: rgb(36, 21, 56);
+    color: white;
+    padding: 22px;
+    margin-top: 25px;
+}
+
+.media p {
+    color: rgb(238, 229, 247);
+}
+
+.media iframe {
+    width: 100%;
+    height: 400px;
+    border: 0;
+}
+
+.pager {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid rgb(221, 210, 233);
+}
+
+.pager a {
+    color: rgb(101, 67, 141);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer {
+    background-color: rgb(36, 21, 56);
+    color: white;
+    padding: 25px 5%;
+    margin-top: 30px;
+}
+
+footer a {
+    color: rgb(215, 186, 255);
+}
+
+@media screen and (max-width: 700px) {
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .member {
+        width: calc(50% - 10px);
+        min-width: 145px;
+    }
+
+    .media iframe {
+        height: 230px;
+    }
+
+    .pager {
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .member {
+        width: 100%;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 6px;
+    }
+}
+
+
+/* Navegación inferior en burbujas */
+.burbujas-contenido {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto 45px;
+    padding: 22px 18px;
+    background-color: rgb(238, 231, 246);
+    border: 1px solid rgb(223, 210, 237);
+    border-radius: 18px;
+    text-align: center;
+}
+
+.burbujas-contenido h3 {
+    margin: 0 0 15px;
+    color: rgb(84, 52, 119);
+    font-size: 19px;
+}
+
+.burbujas-lista {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.burbuja {
+    display: inline-block;
+    padding: 11px 19px;
+    background-color: white;
+    color: rgb(84, 52, 119);
+    border: 1px solid rgb(203, 184, 223);
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.burbuja:hover,
+.burbuja.actual {
+    background-color: rgb(101, 67, 141);
+    color: white;
+}
+
+@media screen and (max-width: 600px) {
+    .burbujas-lista {
+        gap: 8px;
+    }
+
+    .burbuja {
+        padding: 9px 13px;
+        font-size: 12px;
+    }
+}
+
+/* Menu superior retirado para evitar navegacion redundante */
+nav { display: none; }
+
+/* Ajustes sencillos de presentación */
+body { font-family: Arial, Helvetica, sans-serif; }
+img { max-width: 100%; height: auto; }
+a { transition: 0.2s; }
+a:hover { opacity: 0.85; }
+footer { text-align: center; }

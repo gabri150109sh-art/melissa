@@ -1,0 +1,148 @@
+
+
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(248, 245, 252);
+    color: rgb(41, 32, 51);
+    line-height: 1.65;
+}
+.topline {
+    background: rgb(238, 232, 245);
+    color: rgb(68, 52, 84);
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+    border-bottom: 1px solid rgb(216, 204, 229);
+}
+header {
+    background: rgb(36, 21, 56);
+    color: white;
+    padding: 20px 5%;
+}
+.logo {
+    color: rgb(224, 202, 250);
+    font-size: 27px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.container { width: 90%; max-width: 1100px; margin: auto; }
+.hero {
+    background-image: linear-gradient(rgba(30,15,48,.78), rgba(30,15,48,.78)),
+    url("portada_bts.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 85px 5%;
+}
+.hero h1 { font-size: 48px; line-height: 1.1; }
+.hero p { max-width: 680px; }
+.eyebrow { color: rgb(226, 202, 250); font-weight: bold; }
+section { padding: 42px 0; }
+h2 { color: rgb(84, 52, 119); }
+p { text-align: justify; }
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+.feature-img { width: 100%; max-height: 430px; object-fit: cover; border-radius: 7px; }
+.data-box {
+    background: white;
+    border: 1px solid rgb(227, 217, 238);
+    padding: 20px;
+    margin-top: 20px;
+}
+.index-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+.indice-card {
+    display: block;
+    overflow: hidden;
+    background: white;
+    color: rgb(68, 54, 79);
+    border-radius: 10px;
+    text-align: center;
+    text-decoration: none;
+    box-shadow: 0 5px 18px rgba(0,0,0,.2);
+}
+.indice-card img { width: 100%; height: 220px; object-fit: cover; display: block; }
+.indice-card span {
+    display: block;
+    padding: 15px 8px;
+    min-height: 58px;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: bold;
+}
+.indice-card:hover { outline: 3px solid rgb(169, 139, 215); }
+.indice-visual { background: rgb(16, 13, 23); color: white; }
+.indice-visual h2 { color: white; text-align: center; margin: 0 0 25px; }
+.btn {
+    display: inline-block;
+    padding: 11px 19px;
+    margin: 8px 8px 0 0;
+    background: rgb(199, 167, 237);
+    color: rgb(36, 21, 56);
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.btn:hover { background: rgb(225, 208, 245); }
+.navigation-hub {
+    background: rgb(238, 231, 246);
+    border: 1px solid rgb(223, 210, 237);
+    border-radius: 10px;
+    padding: 22px;
+    text-align: center;
+    margin: 35px auto;
+}
+.navigation-hub h3 { color: rgb(84, 52, 119); margin-top: 0; }
+.page-banner { background: rgb(76, 50, 109); color: white; padding: 45px 5%; }
+.page-banner h1 { font-size: 38px; margin: 5px 0; }
+.breadcrumb { padding: 14px 5%; color: rgb(117, 103, 129); font-size: 14px; }
+.breadcrumb a { color: rgb(101, 67, 141); }
+.article { max-width: 900px; margin: auto; }
+.article h2 { margin-top: 35px; }
+.article figure { margin: 25px 0; }
+.article figure img { width: 100%; max-height: 430px; object-fit: cover; }
+.article figcaption { color: rgb(117, 103, 129); font-size: 13px; }
+.quote {
+    background: rgb(238, 231, 246);
+    border-left: 5px solid rgb(141, 104, 183);
+    padding: 15px;
+    margin: 25px 0;
+}
+.media { background: rgb(36, 21, 56); color: white; padding: 22px; margin-top: 25px; }
+.media iframe { width: 100%; height: 400px; border: 0; }
+.pager {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid rgb(221, 210, 233);
+}
+.pager a { color: rgb(101, 67, 141); font-weight: bold; text-decoration: none; }
+@media (max-width: 750px) {
+    .split { grid-template-columns: 1fr; }
+    .index-grid { grid-template-columns: repeat(2, 1fr); }
+    .hero h1 { font-size: 37px; }
+}
+@media (max-width: 480px) {
+    .index-grid { grid-template-columns: 1fr; }
+    .indice-card img { height: 210px; }
+    .pager { flex-direction: column; }
+}
+
+
+/* Ajustes sencillos de presentación */
+body { font-family: Arial, Helvetica, sans-serif; }
+img { max-width: 100%; height: auto; }
+a { transition: 0.2s; }
+a:hover { opacity: 0.85; }
+footer { text-align: center; }

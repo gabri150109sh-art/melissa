@@ -1,0 +1,42 @@
+BTS WORLD - PORTAL WEB TEMATICO
+Trabajo de Investigación Formativa - Informática II
+
+DATOS DE LA ESTUDIANTE
+Nombre: Melissa Diaz Marin
+Código universitario: 22633018
+Ciclo: II
+Tema: BTS y sus integrantes
+
+TECNOLOGÍAS UTILIZADAS
+- HTML para organizar el contenido de las páginas.
+- CSS para los colores, tamaños, espacios e imágenes.
+- No se utiliza Java ni JavaScript.
+
+ESTRUCTURA
+- index.html: abre la página de presentación.
+- Presentacion/Presentacion.html: presentación, datos de la estudiante e índice general.
+- Principal/Principal.html: página principal del tema.
+- Contenido1/Contenido1.html: historia de BTS.
+- Contenido2/Contenido2.html: los siete integrantes.
+- Contenido3/Contenido3.html: música y legado.
+- Fuentes/Fuentes.html: referencias bibliográficas.
+- Cada carpeta de página contiene su propio archivo estilos.css y sus imágenes locales.
+- No existe una carpeta CSS independiente.
+
+COLORES
+Los colores del diseño están escritos usando valores RGB en los archivos CSS para que sean fáciles de reconocer y modificar.
+
+COMO ABRIR
+1. Descomprime el archivo ZIP.
+2. Abre la carpeta BTS_World_Simple.
+3. Haz doble clic en index.html.
+4. Se abrirá el portal en el navegador.
+5. Usa los enlaces para visitar cada contenido y regresar a las otras páginas.
+
+CRITERIOS DE EVALUACIÓN
+El proyecto incluye presentación, página principal, tres páginas secundarias, página de fuentes, favicon, hojas de estilo externas, contenido ampliado, referencias bibliográficas y enlaces de navegación.
+Las páginas principal y secundarias muestran al menos dos referencias bibliográficas y citas dentro del texto.
+Las imágenes utilizadas están guardadas localmente dentro de las carpetas de sus páginas.
+
+IMPORTANTE
+El ZIP contiene el portal listo para abrir y revisar. El alojamiento en un servidor debe realizarse desde la cuenta o plataforma indicada por el docente; abrirlo localmente no reemplaza ese paso.
