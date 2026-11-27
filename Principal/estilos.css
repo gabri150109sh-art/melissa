@@ -164,3 +164,32 @@ img { max-width: 100%; height: auto; }
 a { transition: 0.2s; }
 a:hover { opacity: 0.85; }
 footer { text-align: center; }
+
+.citation {
+    display: inline-block;
+    padding: 0 4px;
+    background: rgb(255, 239, 166);
+    color: rgb(67, 45, 93);
+    border-radius: 3px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.citation:hover { background: rgb(255, 225, 112); }
+.audio-box {
+    padding: 22px;
+    margin: 35px auto;
+    background: white;
+    border: 1px solid rgb(227, 217, 238);
+    border-radius: 6px;
+}
+.audio-box h2 { margin-top: 0; }
+.audio-box audio { width: 100%; max-width: 700px; }
+.video-box {
+    padding: 22px;
+    margin: 25px auto;
+    background: white;
+    border: 1px solid rgb(227, 217, 238);
+    border-radius: 6px;
+}
+.video-box h2 { margin-top: 0; }
+.video-box video { display: block; width: 100%; max-height: 520px; background: black; }

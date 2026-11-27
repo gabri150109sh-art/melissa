@@ -22,6 +22,8 @@ ESTRUCTURA
 - Fuentes/Fuentes.html: referencias bibliográficas.
 - Cada carpeta de página contiene su propio archivo estilos.css y sus imágenes locales.
 - No existe una carpeta CSS independiente.
+- Las páginas Principal y Contenido1, Contenido2 y Contenido3 incluyen un reproductor MP3 local.
+- Las páginas Principal y Contenido1, Contenido2 y Contenido3 incluyen un reproductor de video local.
 
 COLORES
 Los colores del diseño están escritos usando valores RGB en los archivos CSS para que sean fáciles de reconocer y modificar.
@@ -37,6 +39,7 @@ CRITERIOS DE EVALUACIÓN
 El proyecto incluye presentación, página principal, tres páginas secundarias, página de fuentes, favicon, hojas de estilo externas, contenido ampliado, referencias bibliográficas y enlaces de navegación.
 Las páginas principal y secundarias muestran al menos dos referencias bibliográficas y citas dentro del texto.
 Las imágenes utilizadas están guardadas localmente dentro de las carpetas de sus páginas.
+Las citas siguen el sistema autor-fecha y la bibliografía general usa el formato ISO 690.
 
 IMPORTANTE
 El ZIP contiene el portal listo para abrir y revisar. El alojamiento en un servidor debe realizarse desde la cuenta o plataforma indicada por el docente; abrirlo localmente no reemplaza ese paso.
